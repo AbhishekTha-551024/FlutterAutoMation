@@ -1,0 +1,12 @@
+{
+  "name": "my-flutter-harness",
+  "displayName": "My Flutter Harness",
+  "version": "0.1.0",
+  "description": "Agentic Flutter, Firebase, and Figma development harness with architecture rules and MCP servers.",
+  "repository": "https://github.com/AbhishekTha-551024/FlutterAutoMation",
+  "suggestedPrompts": [
+    "Scaffold a new feature following the feature-first architecture rules",
+    "Review my ChangeNotifier provider and async error handling",
+    "Inspect Firestore collections and security rules for this app"
+  ]
+}

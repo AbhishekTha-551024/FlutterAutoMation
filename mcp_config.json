@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "flutter-harness-dart": {
+      "command": "dart",
+      "args": [
+        "mcp-server"
+      ]
+    },
+    "flutter-harness-firebase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "firebase-tools@latest",
+        "mcp"
+      ],
+      "enabledTools": [
+        "firebase_get_environment",
+        "firestore_list_collections",
+        "firestore_list_documents",
+        "firestore_get_document",
+        "firestore_query_collection",
+        "firebase_get_security_rules",
+        "firebase_validate_security_rules"
+      ]
+    },
+    "flutter-harness-figma": {
+      "serverUrl": "https://mcp.figma.com/mcp"
+    }
+  }
+}
